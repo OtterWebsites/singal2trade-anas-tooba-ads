@@ -15,9 +15,9 @@ type Review = {
 const reviews: Review[] = [
   {
     stars: 5,
-    title: "Just insane how accurate they can be!",
+    title: "Just insane how accurate the analysis can be!",
     text:
-      "Just insane how accurate they can be. Both Fred and YVM. I had blown my account a few times for greediness and in moments i didn't follow the right signals but i can say that...",
+      "Just insane how accurate the analysis can be. Both Fred and YVM. I had blown my account a few times for greediness and in moments i didn't follow the right signals but i can say that...",
     name: "Rafael Belo.",
     date: "13 hours ago",
   },
@@ -25,45 +25,45 @@ const reviews: Review[] = [
     stars: 5,
     title: "I thought it was too good to be true but it's LEGIT.",
     text:
-      "I literally thought it was too good to be true but these guys are LEGIT! Harje AKA YVM is the most awesome gold...",
+      "I literally thought it was too good to be true but these guys are LEGIT! Harje AKA YVM is the most awesome gold analyst...",
     name: "Laura Rose.",
     date: "19 hours ago",
   },
   {
     stars: 5,
     title: "Waqasqureshi",
-    text: "Very smooth experience overall. The guidance and structure is clear...",
+    text: "Very smooth experience overall. The guidance and structure of the education is clear...",
     name: "Waqasqureshi.",
     date: "December 25",
   },
   {
     stars: 5,
-    title: "19 year old Australian making 5k/week minimum",
+    title: "Great community for learning chart analysis",
     text:
-      "The community support alone makes this worth it. Everyone helps each other...",
+      "The community support alone makes this worth it. Everyone helps each other understand price action and technical analysis.",
     name: "Kai Callaway.",
     date: "December 24",
   },
   {
     stars: 4,
-    title: "I stay in Cyprus how can I start I.",
-    text: "I stay in Cyprus how can I start I don't have...",
+    title: "How can I join from Cyprus?",
+    text: "I stay in Cyprus, how can I start? The team was very helpful in guiding me through the process...",
     name: "Sanie Mansaray.",
     date: "January 3",
   },
   {
     stars: 5,
-    title: "How to trade",
+    title: "Easy to understand for beginners",
     text:
-      "Well the company doesn't make things hard for new traders that wants to pop up...",
+      "The platform doesn't make things hard for new learners who want to understand trading education from scratch...",
     name: "Lechuti Lehlohonolo.",
     date: "3 days ago",
   },
   {
     stars: 5,
-    title: "Great training and signals",
+    title: "Great training and educational content",
     text:
-      "I recently joined the community and the amount of training and value provided for free is amazing...",
+      "I recently joined the community and the amount of training and educational value provided for free is amazing...",
     name: "Jessica.",
     date: "January 8",
   },

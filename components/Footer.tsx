@@ -89,7 +89,7 @@ export default function Footer() {
     { label: "YouTube", href: "#", Icon: Youtube },
     { label: "Instagram", href: "#", Icon: Instagram },
     { label: "WhatsApp", href: "#", Icon: MessageCircle },
-    { label: "Telegram", href: "#", Icon: Send },
+    { label: "Telegram", href: "https://t.me/+Y3qwjWwr-PhhMzIy", Icon: Send },
   ];
 
   const accordions: AccordionItem[] = [
@@ -396,10 +396,10 @@ export default function Footer() {
   ];
 
   const legalLinks = [
-    { label: "Legal Notice", href: "#" },
-    { label: "Imprint", href: "#" },
-    { label: "Terms & Conditions", href: "#" },
-    { label: "Data Privacy", href: "#" },
+    { label: "Legal Notice", href: "https://signals2trade.com/legal/" },
+    { label: "Terms & Conditions", href: "https://signals2trade.com/terms-and-conditions/" },
+    { label: "Data Privacy", href: "https://signals2trade.com/data-privacy/" },
+    { label: "Risk Disclaimer", href: "https://signals2trade.com/risk-disclaimer/" },
   ];
 
   return (
@@ -472,6 +472,8 @@ export default function Footer() {
               key={label}
               href={href}
               aria-label={label}
+              target="_blank"
+              rel="noopener noreferrer"
               className="grid h-10 w-10 place-items-center rounded-full border border-white/10 bg-white/[0.04] text-gray-200/90 transition hover:border-white/20 hover:bg-white/[0.06] hover:text-white"
             >
               <Icon className="h-4 w-4" />
@@ -481,6 +483,16 @@ export default function Footer() {
 
         {/* Legal content (left aligned) */}
         <div className="mt-8 space-y-6 text-[15px] leading-relaxed text-gray-400">
+          <div className="h-px w-full bg-white/10" />
+
+          <p>
+            Funding Umbrella Holdings Ltd. has its Registered Address at 10 Manoel Street,
+            Castries, Saint Lucia with Incorporation Number 2024-00336 and is hosting,
+            designing and operating the website on behalf of S2T.
+          </p>
+
+          <div className="h-px w-full bg-white/10" />
+
           <p>
             [Signals2trade] is a marketing/affiliate business registered at #10
             Manoel Street, Castries, St.Lucia. Content is for informational and
@@ -579,6 +591,8 @@ export default function Footer() {
                 <a
                   key={l.label}
                   href={l.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="
                     flex h-16 items-center justify-center
                     text-center

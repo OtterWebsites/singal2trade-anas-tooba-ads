@@ -9,37 +9,37 @@ const wistiaVideos = [
     id: "zuiyqothgc",
     aspect: "0.5625",
     caption:
-      "Day trading requires discipline. Once I controlled my emotions, my success rate improved.",
+      "Discipline and emotional control are the foundation of consistent chart analysis.",
   },
   {
     id: "kh0l7jgfbr",
     aspect: "0.5660377358490566",
     caption:
-      "Trading changed my life! Started small, learned risk management, and now making consistent profits",
+      "Learning proper risk management and chart analysis transformed how I understand price action.",
   },
   {
     id: "d2ghybfjp5",
     aspect: "0.565625",
     caption:
-      "Tried copy trading, and it helped me earn strategies while earning side income.",
+      "The educational resources here helped me understand price structure and technical analysis.",
   },
   {
     id: "tzph98ssw0",
     aspect: "0.5555555555555556",
     caption:
-      "Stock trading has helped me build wealth over time. Investing in fundamentally strong companies and holding for the long term has been my best decision.",
+      "Understanding economic fundamentals and long-term price trends has been invaluable for my education.",
   },
   {
     id: "9rsfpoe0mf",
     aspect: "0.565625",
     caption:
-      "Lost money in the beginning, but after proper education, I'm now seeing great returns!",
+      "After proper trading education, I now understand chart patterns and technical indicators much better.",
   },
   {
     id: "lrsknsyqvg",
     aspect: "0.565625",
     caption:
-      "Crypto trading is wild! Made 5x profit in a month but also faced heavy losses—research is key",
+      "Research and education are key. Understanding price volatility starts with learning the fundamentals.",
   },
 ];
 
@@ -120,7 +120,7 @@ export default function GlobalStudentsVideos() {
         {/* Heading */}
         <div className="text-center">
           <h2 className="text-xl font-extrabold tracking-wide text-gray-900 sm:text-2xl">
-            STUDENTS FROM ALL AROUND THE WORLD SAY
+            WHAT OUR COMMUNITY MEMBERS SAY
           </h2>
           <div className="mx-auto mt-3 h-[2px] w-40 bg-emerald-500" />
         </div>

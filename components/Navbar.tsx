@@ -6,12 +6,12 @@ import { useEffect, useState } from "react";
 
 const navLinks = [
   { label: "Why is it free?", href: "#why-free" },
-  { label: "Members' Results", href: "#results" },
   { label: "Our Services", href: "#services" },
-  { label: "Who is Leannard?", href: "#leannard" },
+  { label: "About S2T", href: "#about" },
+  { label: "Community", href: "#community" },
 ];
 
-const TELEGRAM_LINK = "https://t.me/+qTBeOiPtYEkyOTBi";
+const TELEGRAM_LINK = "https://t.me/+Y3qwjWwr-PhhMzIy";
 const LOGO_SRC = "/profile.png";
 
 export default function Navbar() {

@@ -34,16 +34,20 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Heading Above Video (Client Required) */}
+      {/* Heading Above Video */}
       <div className="mx-auto max-w-6xl px-4 pt-6 text-center">
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight text-gray-900">
-          COPY{" "}
+          FREE ACCESS TO{" "}
           <span className="text-emerald-600">
-            MY PREMIUM SIGNALS FOR FREE
+            PREMIUM TRADING EDUCATION
           </span>
           <br />
-          AND CONSTANTLY
+          &amp; ECONOMIC ANALYSIS
         </h1>
+        <p className="mt-4 text-base sm:text-lg text-gray-600 max-w-2xl mx-auto">
+          Signal2Trade (S2T) is an educational platform providing weekly economic analysis,
+          technical analysis, and a supportive learning community — completely free.
+        </p>
       </div>
 
       {/* Video Section (Silent Autoplay) */}

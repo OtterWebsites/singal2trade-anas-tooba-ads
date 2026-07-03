@@ -5,6 +5,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
+// Taboola pixel ID
+const TABOOLA_ID = 2062302;
+
 const nunito = Nunito({
   subsets: ["latin"],
   weight: ["200", "300", "400", "500", "600", "700", "800", "900"],
@@ -19,22 +22,22 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Signals 2 Trade | Free Trading Signals & Community",
+    default: "Signals 2 Trade | Trading Education & Economic Analysis Community",
     template: "%s | Signals 2 Trade",
   },
 
   description:
-    "Join Signals 2 Trade for free trading signals, weekly market insights, and exclusive trading education. Discover real member results and improve your trading strategy.",
+    "Signal2Trade (S2T) is an educational platform providing economic analysis, technical analysis, and chart analysis resources. Join our free educational community on Telegram.",
 
   keywords: [
-    "trading signals",
-    "free trading signals",
-    "forex signals",
-    "crypto trading signals",
-    "stock trading signals",
-    "trading community",
-    "telegram trading group",
+    "trading education",
+    "economic analysis",
+    "chart analysis",
+    "technical analysis",
+    "price action education",
+    "educational community",
     "signals 2 trade",
+    "s2t community",
   ],
 
   alternates: {
@@ -56,9 +59,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Signals 2 Trade | Free Trading Signals & Community",
+    title: "Signals 2 Trade | Trading Education & Economic Analysis Community",
     description:
-      "Access free trading signals, expert insights, and community trading results. Join Signals 2 Trade today.",
+      "Access free trading education, economic analysis, and technical analysis resources. Join the Signal2Trade educational community today.",
     siteName,
     images: [
       {
@@ -72,9 +75,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Signals 2 Trade | Free Trading Signals",
+    title: "Signals 2 Trade | Trading Education Community",
     description:
-      "Join our free trading signals group and access professional market insights.",
+      "Join our free educational community and access professional economic analysis and chart breakdowns.",
     images: [`${siteUrl}/twitter-image`],
   },
 
@@ -125,6 +128,27 @@ export default function RootLayout({
                 "query-input": "required name=search_term_string",
               },
             }),
+          }}
+        />
+
+        {/* Taboola Pixel */}
+        <Script
+          id="taboola-pixel"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window._tfa = window._tfa || [];
+              window._tfa.push({notify: 'event', name: 'page_view', id: ${TABOOLA_ID}});
+              !function (t, f, a, x) {
+                if (!document.getElementById(x)) {
+                  t.async = 1; t.src = a; t.id = x;
+                  f.parentNode.insertBefore(t, f);
+                }
+              }(document.createElement('script'),
+              document.getElementsByTagName('script')[0],
+              '//cdn.taboola.com/libtrc/unip/${TABOOLA_ID}/tfa.js',
+              'tb_tfa_script');
+            `,
           }}
         />
 
